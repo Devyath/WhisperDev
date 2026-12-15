@@ -1,0 +1,6 @@
+# Names and terms Whisper often gets wrong - one per line.
+# Copy this file to dictionary.txt (Install.bat does it for you) and add your own.
+# Examples:
+Ollama
+Qwen
+Kubernetes

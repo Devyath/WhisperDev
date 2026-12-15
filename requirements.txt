@@ -1,0 +1,10 @@
+# Core dependencies (installed for everyone)
+ollama
+pymupdf
+faster-whisper
+sounddevice
+numpy
+pynput
+pyperclip
+pystray
+pillow

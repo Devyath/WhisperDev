@@ -1,0 +1,4 @@
+# Extra CUDA libraries for NVIDIA GPUs (installed automatically when an NVIDIA GPU is detected).
+# Skipping these runs Whisper on the CPU, which works but is slower.
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
