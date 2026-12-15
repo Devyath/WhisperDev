@@ -2,6 +2,10 @@
 
 **Free, private voice dictation for Windows. Hold a key, talk, let go, and your words are typed wherever your cursor is.**
 
+![Animated illustration: hold the Right Alt key, speak a sentence with "um" and a false start, release, and the cleaned-up text "The meeting is at six. Can you bring the slides?" appears in an email while the status pill goes from idle to recording to working.](docs/demo.gif)
+
+<sub>Animated illustration of how it works, not a screen recording.</sub>
+
 It works like Wispr Flow or Apple Dictation, but everything runs on your own PC. Speech is turned into text by [Whisper](https://github.com/SYSTRAN/faster-whisper), then tidied up by simple rules or, on stronger PCs, a small local AI model through [Ollama](https://ollama.com). No account, no subscription, and no audio or text ever leaves your computer.
 
 [![CI](https://github.com/Devyath/WhisperDev/actions/workflows/ci.yml/badge.svg)](https://github.com/Devyath/WhisperDev/actions/workflows/ci.yml)
